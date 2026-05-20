@@ -31,12 +31,9 @@ asr:
   device: auto  # auto | cpu | cuda
 
 llm:
-#  api_key: ${DASHSCOPE_API_KEY}
-#  base_url: https://dashscope.aliyuncs.com/compatible-mode/v1
-#  model: qwen-plus
-  api_key: "ak_23g4i23yS2cY3WF4OJ1la7IM5yp3v"
-  base_url: "https://api.longcat.chat/openai"
-  model: "LongCat-Flash-Chat"
+  api_key: ${DASHSCOPE_API_KEY}
+  base_url: https://dashscope.aliyuncs.com/compatible-mode/v1
+  model: qwen-plus
 
 audio:
   fps: 50
