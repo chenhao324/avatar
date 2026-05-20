@@ -1,0 +1,90 @@
+# Docker ignore file
+
+# Development files
+.git
+.github
+.gitignore
+.gitattributes
+
+# IDE files
+.vscode
+.idea
+*.swp
+*.swo
+
+# Environment files
+.env
+.env.local
+.venv
+venv
+env
+ENV
+
+# Python cache and build files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Node.js
+web/node_modules
+web/.npm
+web/.cache
+
+# Docker files (don't copy docker configs to themselves)
+Dockerfile*
+docker-compose*
+.dockerignore
+
+# Logs and databases
+*.log
+*.sqlite3
+db.sqlite3
+
+# Model files (should be mounted as volumes)
+models/*
+data/*
+
+# Temporary files
+*.tmp
+*.temp
+.DS_Store
+Thumbs.db
+
+# Documentation
+docs/
+*.md
+
+# Test files
+tests/
+.testing/
+coverage/
+htmlcov/
+.pytest_cache/
+.tox/
+.coverage
+.coverage.*
+coverage.xml
+
+# Jupyter
+.ipynb_checkpoints
+
+# Local development
+*.local.yaml
+secrets.yaml
