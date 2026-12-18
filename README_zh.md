@@ -10,7 +10,7 @@
 
 <img src="assets/linly_logo.png" /><br>
 
-[**English**](./README.md) | [**中文简体**](./README_zh.md)
+[🇬🇧 **English**](./README.md) | [🇨🇳 **中文简体**](./README_zh.md) | [🇪🇸 **Español**](./README_es.md)
 
 </div>
 
